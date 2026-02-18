@@ -1,0 +1,3 @@
+/home/kamitani/cpu32min/cpu32min.vhd:344:5:@45ns:(report note): mem_init: loaded 35 words from /home/kamitani/cpu32min/out_rust_vhdl/case18_cmp_combo.tb.hex
+/home/kamitani/cpu32min/tb_llvm_case.vhd:57:13:@1375ns:(report note): PASS: main return value matched expected
+simulation finished @1375ns

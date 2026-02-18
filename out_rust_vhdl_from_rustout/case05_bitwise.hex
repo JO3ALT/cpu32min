@@ -1,0 +1,14 @@
+# CPU32 prog.hex (1 word per line)
+20fffffc
+70000000
+31d00000
+48dffffc
+70000000
+405ffffc
+1ad50000
+1a1d0000
+20ff0004
+72000000
+31d00005
+48dffffc
+70fffff8
